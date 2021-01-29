@@ -8,6 +8,8 @@ Following this process ensures that our materials remains clear, consistent, and
 
 ## The Process
 
+We maintain [a project board](https://github.com/open-organization/editorial/projects/1) to visualize the flow of work through this editorial process.
+
 ### Backlog
 
 Anyone with an idea for new materials the community might create should list those ideas in the ``Backlog``. An idea can exist simply as a "note" in this column, or the submitter can create [an editorial issue](https://github.com/open-organization/editorial/issues) pertaining to the idea. Anyone interested in working on new community materials can view the ``Backlog`` for inspiration.
