@@ -52,8 +52,8 @@ Materials that are ``Scheduled`` are ready to publish, and all stakeholders have
 
 ### Published & Promoting
 
-Work that's ``Published`` has been released—a video is live on YouTube, an article is live on Opensource.com, etc. The work is now ready for promotion via social media channels. Social media account maintainers use this space to coordinate their promotional efforts. Work exists in this column for one month after its publication, at which point we remove it from the editorial queue.
+Work that's ``Published`` has been released—a video is live on YouTube, an article is live on Opensource.com, etc. The work is now ready for promotion via social media channels. Social media account maintainers use this space to coordinate their promotional efforts. When that has concluded, we official close the issue and mark the item ``Completed``.
 
 ### Completed
 
-Work that has been published and sufficiently promoted moves here before it gets archived. At this time, the GitHub issue associated with the work gets closed. Issues remain ``Completed`` for one month, for purposes of reporting.
+Work that has been published and sufficiently promoted moves here before it gets archived. Issues remain ``Completed`` for one month, for purposes of reporting.
